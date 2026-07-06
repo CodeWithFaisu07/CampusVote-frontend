@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cast Your Vote | CampusVote</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Campus<span>Vote</span></div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html">Back to dashboard</a></li>
+        </ul>
+    </nav>
+
+    <div class="section">
+        <div class="section-title">
+            <h2>Select Your Candidate</h2>
+            <p>Class Representative Election - Section A</p>
+        </div>
+
+        <div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem;" id="candidateList">
+            
+            <!-- Candidate 1 -->
+            <div class="candidate-card" onclick="selectCandidate(this, 'Faisal Khan')">
+                <div class="avatar" style="background: linear-gradient(var(--primary), #818cf8);"></div>
+                <div>
+                    <h3 style="margin:0;">Faisal Khan</h3>
+                    <p style="margin:0; font-size:0.9rem; color:var(--secondary);">B.Tech CSE - Roll #21</p>
+                </div>
+            </div>
+
+            <!-- Candidate 2 -->
+            <div class="candidate-card" onclick="selectCandidate(this, 'Vishwamohan Sharma')">
+                <div class="avatar" style="background: linear-gradient(#f43f5e, #fb923c);"></div>
+                <div>
+                    <h3 style="margin:0;">Vishwamohan Sharma</h3>
+                    <p style="margin:0; font-size:0.9rem; color:var(--secondary);">B.Tech CSE - Roll #54</p>
+                </div>
+            </div>
+
+            <!-- Candidate 3 -->
+            <div class="candidate-card" onclick="selectCandidate(this, 'Harsh Pratap')">
+                <div class="avatar" style="background: linear-gradient(#8b5cf6, #ec4899);"></div>
+                <div>
+                    <h3 style="margin:0;">Harsh Pratap</h3>
+                    <p style="margin:0; font-size:0.9rem; color:var(--secondary);">B.Tech CSE - Roll #12</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+            <button id="voteBtn" class="btn btn-primary" onclick="confirmVote()" disabled style="opacity: 0.5; padding: 1.2rem 3rem; font-size: 1.1rem;">
+                Submit My Vote
+            </button>
+            <p style="margin-top: 1rem; color: var(--secondary); font-size: 0.8rem;">Note: This action cannot be undone.</p>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

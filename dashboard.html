@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elections Dashboard | CampusVote</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Campus<span>Vote</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Elections</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="section">
+        <div class="section-title">
+            <h2 style="text-align: left;">Welcome to Dashboard</h2>
+            <p style="text-align: left;">Available election cycles for you in <b>Computer Science Dept.</b></p>
+        </div>
+
+        <div class="cards-container">
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3>CR Election 2026</h3>
+                <p>Status: <span style="color:var(--success); font-weight:bold;">LIVE</span></p>
+                <p>Deadline: Tonight, 11:59 PM</p>
+                <a href="vote.html" class="btn btn-primary" style="width:100%; text-align:center;">Vote Now</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📚</div>
+                <h3>Faculty Mentor</h3>
+                <p>Status: <span style="color:var(--success); font-weight:bold;">LIVE</span></p>
+                <p>Deadline: Dec 15, 2026</p>
+                <a href="vote.html" class="btn btn-primary" style="width:100%; text-align:center;">Vote Now</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 CampusVote | The Secure Voting Portal</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

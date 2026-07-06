@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | CampusVote</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-grid {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            min-height: 100vh;
+        }
+
+        .sidebar {
+            background: var(--dark);
+            color: white;
+            padding: 2rem;
+        }
+
+        .sidebar-nav {
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .sidebar-nav li {
+            margin-bottom: 1rem;
+        }
+
+        .sidebar-nav a {
+            color: #94a3b8;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .sidebar-nav a.active,
+        .sidebar-nav a:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .main-content {
+            padding: 3rem;
+            background: #f1f5f9;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+        }
+
+        .stat-card h4 {
+            color: var(--secondary);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-card p {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--dark);
+        }
+
+        .election-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            max-width: 600px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="admin-grid">
+        <aside class="sidebar">
+            <div class="logo">Campus<span>Vote</span></div>
+            <p style="font-size: 0.7rem; color: var(--primary); margin-top: -5px; font-weight: bold;">ADMIN PORTAL</p>
+
+            <ul class="sidebar-nav">
+                <li><a href="#" class="active">Overview</a></li>
+                <li><a href="#create">Create Election</a></li>
+                <li><a href="index.html">View Website</a></li>
+                <li><a href="login.html">Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <div class="section-title" style="text-align: left;">
+                <h2>Admin Overview</h2>
+                <p>Manage campus democracy from one central hub.</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h4>Total Voters</h4>
+                    <p>1,450</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Active Elections</h4>
+                    <p id="activeCount">2</p>
+                </div>
+                <div class="stat-card">
+                    <h4>Votes Cast</h4>
+                    <p>892</p>
+                </div>
+            </div>
+
+            <div id="create" class="election-form">
+                <h3 style="margin-bottom: 1.5rem;">Create New Election</h3>
+                <form id="createElectionForm">
+                    <div class="form-group">
+                        <label>Election Title</label>
+                        <input type="text" id="electionTitle" placeholder="e.g. Teacher of the Year" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Target Department</label>
+                        <input type="text" id="electionDept" placeholder="e.g. Mechanical Engineering" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Election For</label>
+                        <select id="electionType" required>
+                            <option value="CR">Class Representative</option>
+                            <option value="Teacher">Faculty/Teacher</option>
+                            <option value="Mentor">Academic Mentor</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Deadline Date</label>
+                        <input type="date" id="electionDeadline" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Launch Election</button>
+                </form>
+            </div>
+
+            <div class="section-title" style="text-align: left; margin-top: 4rem;">
+                <h3>Managed Elections</h3>
+            </div>
+            <div id="managedElections" class="cards-container" style="grid-template-columns: 1fr 1fr;">
+                <!-- Existing static ones will be joined by dynamic ones -->
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>

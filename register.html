@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | CampusVote</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background: var(--dark);">
+
+    <div class="auth-container">
+        <div class="auth-box" style="max-width: 500px;">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <div class="logo" style="color:var(--dark); margin-bottom: 0.5rem;">Campus<span>Vote</span></div>
+                <p style="color:var(--secondary);">Student Registration</p>
+            </div>
+
+            <form id="registerForm" onsubmit="handleAuth(event, 'login.html')">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="e.g. Rahul Sharma" required>
+                </div>
+
+                <div style="display: flex; gap: 1rem;">
+                    <div class="form-group" style="flex: 1;">
+                        <label>Roll Number</label>
+                        <input type="text" placeholder="CS-2023-01" required>
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label>Department</label>
+                        <input type="text" placeholder="CSE" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>College Email</label>
+                    <input type="email" placeholder="rahul@college.edu" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Set Password</label>
+                    <input type="password" placeholder="Minimum 8 characters" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Create Account</button>
+
+                <p style="text-align: center; margin-top: 2rem; font-size: 0.9rem; color: var(--secondary);">
+                    Already registered? <a href="login.html" style="color: var(--primary); font-weight: bold; text-decoration: none;">Sign In</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
